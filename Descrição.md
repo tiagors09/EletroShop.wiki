@@ -1,1 +1,0 @@
-Uma aplicação de e-commerce que permite que usuários divulguem e gerenciem a venda de seus eletrodomésticos usados.
