@@ -39,5 +39,3 @@ Exemplos de mensagens de commit no padrão Conventional Commits:
 Ao seguir um padrão de commit como o Conventional Commits, é mais fácil entender as mudanças realizadas no código ao navegar pelo histórico de commits. Além disso, muitas ferramentas e serviços de integração contínua (CI/CD) podem aproveitar esse padrão para automatizar tarefas, como a geração automática de changelogs.
 
 É importante que a equipe do projeto concorde sobre o padrão de commit a ser usado e mantenha a consistência ao longo do desenvolvimento.
-
-Usaremos somente tipo e descrição ```<tipo>: <descrição>```
