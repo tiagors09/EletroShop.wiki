@@ -1,5 +1,3 @@
-# Conventional Commits
-
 Utilizar um padrão de commit é uma prática recomendada para manter um histórico de commits organizado e significativo em projetos de desenvolvimento de software. Um dos padrões de commit mais populares é o **Conventional Commits**, que promove mensagens de commit consistentes e informativas. Aqui está um exemplo de como você pode estruturar mensagens de commit usando o Conventional Commits:
 
 ```
