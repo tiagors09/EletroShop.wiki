@@ -54,6 +54,7 @@ classDiagram
     }
 
     class UsuarioDAOImpl {
+        - ArrayList<Usuario> usuarios
         + salvar(Usuario u): void
         + apagar(Long ID): void
         + atualizar(Usuario u): void
@@ -70,6 +71,7 @@ classDiagram
     }
 
     class ProdutoDAOImpl {
+        - ArrayList<Produto> produtos
         + save(Produto p): void
         + delete(Long ID): void
         + update(Produto p): void
