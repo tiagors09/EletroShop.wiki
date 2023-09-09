@@ -1,4 +1,4 @@
-1. [**Visão Geral do Projeto:**](Visão-Geral-do-Projeto)
+1. [**Visão Geral do Projeto:**](visao-geral-do-projeto)
    - Descrição concisa do propósito e objetivo do projeto.
 
 2. **Requisitos do Cliente:**
@@ -19,7 +19,7 @@
 7. **Modelo de Dados:**
    - Descrição das tabelas do banco de dados, seus campos e relacionamentos.
 
-8. [**Design de Interface de Usuário (UI/UX):**](Design-de-Interface-de-Usuário-(UI/UX))
+8. [**Design de Interface de Usuário (UI/UX):**](design-de-interface-de-usuario)
    - Capturas de tela ou protótipos de todas as páginas e telas de usuário, juntamente com as diretrizes de design.
 
 9. **Funcionalidades Principais:**
