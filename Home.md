@@ -16,7 +16,7 @@
 6. **Tecnologias Utilizadas:**
    - Lista das linguagens de programação, frameworks, bibliotecas e ferramentas utilizadas no projeto.
 
-7. **Modelo de Dados:**
+7. [**Modelo de Dados:**](Modelo-de-Dados)
    - Descrição das tabelas do banco de dados, seus campos e relacionamentos.
 
 8. [**Design de Interface de Usuário:**](Design-de-Interface-de-Usuário)
