@@ -19,7 +19,7 @@
 7. **Modelo de Dados:**
    - Descrição das tabelas do banco de dados, seus campos e relacionamentos.
 
-8. **Design de Interface de Usuário (UI/UX):**
+8. [**Design de Interface de Usuário (UI/UX):**](Design-de-Interface-de-Usuário-(UI/UX))
    - Capturas de tela ou protótipos de todas as páginas e telas de usuário, juntamente com as diretrizes de design.
 
 9. **Funcionalidades Principais:**
