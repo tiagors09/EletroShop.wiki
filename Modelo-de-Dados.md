@@ -83,12 +83,10 @@ classDiagram
         - Produto[] produtos
     }
 
-    class AutenticacaoAutorizacao {
-        <<servico>>
-    }
-
     UsuarioDAOImpl --|> UsuarioDAO : implements
     ProdutoDAOImpl --|> ProdutoDAO : implements
     Usuario "*" --> "1" Localizacao
     Carrinho "1" --> "*" Produto
     Usuario "1" --> "1" Carrinho
+
+    note "As implementações das interfaces de DAO serão Singletons até a integração com o Firebase"
