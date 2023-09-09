@@ -4,13 +4,6 @@ title: Diagrama de Classes EletroShop
 ---
 
 classDiagram
-    class Localizacao {
-        - double latitude
-        - double longitude
-        + Localizacao(double latitude, double longitude)
-        + toString(): string
-    }
-
     class Usuario {
         - Long ID
         - String nome
@@ -19,7 +12,7 @@ classDiagram
         - String bio
         - String email
         - String password
-        + Usuario(String nome, Date dataNascimento, Localizacao local, String bio, String email, String password): void
+        + Usuario(String nome, Date dataNascimento, Localizacao local, String bio, String email, String password)
         + getNome(): String
         + setNome(String valor): void
         + getDataNascimento(): Date
@@ -34,32 +27,46 @@ classDiagram
         - double preco
         - Usuario detentor
         - String descricao
-        + Produto(String nome, double preco, Usuario detentor, String descricao): void
+        + Produto(String nome, double preco, Usuario detentor, String descricao)
         + setNome(String valor): void
         + getNome(): String
+        + setPreco(double valor): void
+        + getPreco(): double
+        + setDetentor(Usuario valor): void
+        + getDetentor(): Usuario
+        + setDescricao(String valor): void
+        + getDescricao(): String
+    }
+
+    class Localizacao {
+        - double latitude
+        - double longitude
+        + Localizacao(double latitude, double longitude)
+        + toString(): string
     }
 
     class UsuarioDAO {
         <<interface>>
-        + save(Usuario u): void
-        + delete(Long ID): void
-        + update(Usuario u): void
-        + read(Long ID): Usuario
+        + salvar(Usuario u): void
+        + apagar(Long ID): void
+        + atualizar(Usuario u): void
+        + ler(Long ID): Usuario
     }
 
     class UsuarioDAOImpl {
-        + save(Usuario u): void
-        + delete(Long ID): void
-        + update(Usuario u): void
-        + read(Long ID): Usuario
+        + salvar(Usuario u): void
+        + apagar(Long ID): void
+        + atualizar(Usuario u): void
+        + ler(Long ID): Usuario
     }
 
     class ProdutoDAO {
         <<interface>>
-        + save(Produto p): void
-        + delete(Long ID): void
-        + update(Produto p): void
-        + read(Long ID): Usuario
+        + salvar(Produto p): void
+        + apagar(Long ID): void
+        + atualizar(Produto p): void
+        + ler(Long ID): Usuario
+        + lerTodosProdutos(): ArrayList<Produto>
     }
 
     class ProdutoDAOImpl {
@@ -67,12 +74,17 @@ classDiagram
         + delete(Long ID): void
         + update(Produto p): void
         + read(Long ID): Usuario
+        + lerTodosProdutos(): ArrayList<Produto>
     }
-
+    
     class Carrinho {
-        <<Service>>
+        <<servico>>
         - Long ID
         - Produto[] produtos
+    }
+
+    class AutenticacaoAutorizacao {
+        <<servico>>
     }
 
     UsuarioDAOImpl --|> UsuarioDAO : implements
