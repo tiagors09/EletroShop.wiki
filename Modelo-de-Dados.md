@@ -90,6 +90,7 @@ classDiagram
     UsuarioDAOImpl --|> UsuarioDAO : implements
     ProdutoDAOImpl --|> ProdutoDAO : implements
     Usuario "*" --> "1" Localizacao
+    Usuario "1" --> "*" Produto
     Carrinho "1" --> "*" Produto
     Usuario "1" --> "1" Carrinho
 
