@@ -82,7 +82,9 @@ classDiagram
     class Carrinho {
         <<servico>>
         - Long ID
+        - Long IDUsuario
         - Produto[] produtos
+        - double subTotal
     }
 
     UsuarioDAOImpl --|> UsuarioDAO : implements
