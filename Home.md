@@ -31,7 +31,7 @@
 11. **Segurança:**
     - Políticas e medidas de segurança implementadas no projeto para proteger dados sensíveis e informações de usuário.
 
-12. **Testes e Qualidade:**
+12. [**Testes e Qualidade:**](Testes-e-Qualidade)
     - Estratégias de teste, casos de teste e relatórios de testes realizados durante o desenvolvimento.
 
 13. **Documentação do Código:**
