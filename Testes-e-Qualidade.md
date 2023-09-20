@@ -1,5 +1,3 @@
-# Testes e Qualidade de Software
-
 Os testes desempenham um papel fundamental no desenvolvimento de software, contribuindo para a qualidade, estabilidade e confiabilidade de um projeto. Neste artigo, abordaremos dois tipos de testes: Test-Driven Development (TDD) e testes end-to-end (E2E), além de discutir a importância dos testes unitários e como usar o JUnit no Android Studio para testar classes.
 
 ## Test-Driven Development (TDD)
