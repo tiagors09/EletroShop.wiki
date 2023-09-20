@@ -5,7 +5,7 @@ title: Diagrama de Classes EletroShop
 
 classDiagram
     class Usuario {
-        - Long ID
+        - UUID ID
         - String nome
         - Date dataNascimento
         - Localizacao local
@@ -27,7 +27,8 @@ classDiagram
         - double preco
         - Usuario detentor
         - String descricao
-        + Produto(String nome, double preco, Usuario detentor, String descricao)
+        + Produto(String nome, double preco, Usuario detentor, String descricao):void
+        + getID(): UUID
         + setNome(String valor): void
         + getNome(): String
         + setPreco(double valor): void
@@ -42,6 +43,8 @@ classDiagram
         - double latitude
         - double longitude
         + Localizacao(double latitude, double longitude)
+        + getLatitude(): double
+        + getLongitude(): double
         + toString(): string
     }
 
