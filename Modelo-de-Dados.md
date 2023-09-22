@@ -7,22 +7,22 @@ classDiagram
     class Usuario {
         - UUID ID
         - String nome
-        - Date dataNascimento
+        - LocalDate dataNascimento
         - Localizacao local
         - String bio
         - String email
         - String password
-        + Usuario(String nome, Date dataNascimento, Localizacao local, String bio, String email, String password)
+        + Usuario(String nome, String dataNascimento, Localizacao local, String bio, String email, String password)
         + getNome(): String
         + setNome(String valor): void
-        + getDataNascimento(): Date
-        + setDataNascimento(Date valor): void
+        + getDataNascimento(): LocalDate
+        + setDataNascimento(String valor): void
         + getLocalizacao(): Localizacao
         + setLocalizacao(Localizacao valor): void
     }
 
     class Produto {
-        - Long ID
+        - UUID ID
         - String nome
         - double preco
         - Usuario detentor
@@ -84,7 +84,7 @@ classDiagram
     
     class Carrinho {
         <<servico>>
-        - Long ID
+        - UUID ID
         - Long IDUsuario
         - Produto[] produtos
         - double subTotal
