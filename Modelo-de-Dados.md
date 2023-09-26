@@ -51,17 +51,19 @@ classDiagram
     class UsuarioDAO {
         <<interface>>
         + salvar(Usuario u): void
-        + apagar(Long ID): void
+        + apagar(UUID ID): void
         + atualizar(Usuario u): void
-        + ler(Long ID): Usuario
+        + ler(UUID ID): Usuario
+        + lerTodosUsuarios(): HashMap<UUID, Usuario>
     }
 
     class UsuarioDAOImpl {
-        - ArrayList<Usuario> usuarios
+        - HashMap<UUID, Usuario> usuarios
         + salvar(Usuario u): void
-        + apagar(Long ID): void
+        + apagar(UUID ID): void
         + atualizar(Usuario u): void
-        + ler(Long ID): Usuario
+        + ler(UUID ID): Usuario
+        + lerTodosUsuarios(): HashMap<UUID, Usuario>
     }
 
     class ProdutoDAO {
