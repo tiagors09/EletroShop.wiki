@@ -5,7 +5,7 @@ title: Diagrama de Classes EletroShop
 
 classDiagram
     class Usuario {
-        - UUID ID
+        - String CPF
         - String nome
         - LocalDate dataNascimento
         - Localizacao local
@@ -51,19 +51,19 @@ classDiagram
     class UsuarioDAO {
         <<interface>>
         + salvar(Usuario u): void
-        + apagar(UUID ID): void
+        + apagar(String CPF): void
         + atualizar(Usuario u): void
-        + ler(UUID ID): Usuario
-        + lerTodosUsuarios(): HashMap<UUID, Usuario>
+        + ler(String CPF): Usuario
+        + lerTodosUsuarios(): HashMap<String, Usuario>
     }
 
     class UsuarioDAOImpl {
-        - HashMap<UUID, Usuario> usuarios
+        - HashMap<String, Usuario> usuarios
         + salvar(Usuario u): void
-        + apagar(UUID ID): void
+        + apagar(String CPF): void
         + atualizar(Usuario u): void
-        + ler(UUID ID): Usuario
-        + lerTodosUsuarios(): HashMap<UUID, Usuario>
+        + ler(String CPF): Usuario
+        + lerTodosUsuarios(): HashMap<String, Usuario>
     }
 
     class ProdutoDAO {
