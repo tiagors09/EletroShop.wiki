@@ -34,6 +34,7 @@ classDiagram
         - double preco
         - Usuario detentor
         - String descricao
+        - StatusProduto status
         + Produto(String nome, double preco, Usuario detentor, String descricao):void
         + getID(): UUID
         + setNome(String valor): void
@@ -44,6 +45,8 @@ classDiagram
         + getDetentor(): Usuario
         + setDescricao(String valor): void
         + getDescricao(): String
+        + getStatusProduto(): StatusProduto
+        + setStatusProduto(StatusProduto valor): void
     }
 
     class Localizacao {
