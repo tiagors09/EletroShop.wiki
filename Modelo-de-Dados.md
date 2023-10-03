@@ -4,7 +4,7 @@ title: Diagrama de Classes EletroShop
 ---
 
 classDiagram
-    StatusProduto {
+    class StatusProduto {
         <<enumeration>>
         A_VENDA,
         EM_OFERTA,
