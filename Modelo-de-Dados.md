@@ -4,6 +4,12 @@ title: Diagrama de Classes EletroShop
 ---
 
 classDiagram
+    enum StatusProduto {
+        A_VENDA,
+        EM_OFERTA,
+        VENDIDO
+    }
+
     class Usuario {
         - String CPF
         - String nome
