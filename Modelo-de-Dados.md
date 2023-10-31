@@ -125,3 +125,4 @@ class EdicaoDePerfilActivity {
     Usuario "1" --> "1" Carrinho
 
     note "As implementações das interfaces de DAO \n serão Singletons até a \n integração com o Firebase"
+```
