@@ -1,8 +1,3 @@
-```mermaid
----
-title: Diagrama de Classes EletroShop
----
-
 classDiagram
     class StatusProduto {
         <<enumeration>>
@@ -102,6 +97,24 @@ classDiagram
         - double subTotal
     }
 
+namespace activities {
+class AnuncioDeProdutoActivity
+class CriacaoDePerfilActivity
+class DetalheProdutoActivity {
+    - Bundle extras
+    - TextView textViewTitulo, textViewPreco, textViewDescricao
+    - ImageView imageViewFoto
+    - ProdutoDAO produtoDAO
+}
+class EdicaoDePerfilActivity {
+    - static final int REQUEST_IMAGE_CAPTURE
+    - Button buttonEditarImagem, buttonCancelar, buttonSalvar
+    - TextInputEditText textInputEditTextNome, textInputEditTextNomeDataNasc, textInputEditTextLocal, textInputEditTextEmail, textInputEditTextSenha, textInputEditTextNomeBio
+    - ImageView imgPerfil
+    - UsuarioDAO usuarioDAO
+    - Usuario usuario
+}
+}
     UsuarioDAOImpl --|> UsuarioDAO : implements
     ProdutoDAOImpl --|> ProdutoDAO : implements
     Usuario "*" --> "1" Localizacao
